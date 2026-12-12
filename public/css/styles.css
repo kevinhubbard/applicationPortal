@@ -1,0 +1,20 @@
+body {
+    background-color: #f5f6f8;
+}
+
+.app-card {
+    transition: transform 0.2s, box-shadow 0.2s;
+    cursor: pointer;
+    text-decoration: none;
+    color: inherit;
+}
+
+.app-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 .5rem 1rem rgba(0,0,0,.15) !important;
+    color: inherit;
+}
+
+.app-icon {
+    font-size: 3rem;
+}
