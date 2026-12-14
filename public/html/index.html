@@ -1,84 +1,136 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MCBoSS Application Portal</title>
+
+    <title>Company Portal</title>
+
+    <!-- Bootstrap CSS -->
     <link rel="stylesheet" href="/bootstrap/css/bootstrap.min.css">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="/bootstrap-icons/bootstrap-icons.min.css">
     <link rel="stylesheet" type="text/css" href="/css/styles.css">
 </head>
 
 <body>
+
     <div class="container py-5">
+
+        <!-- Header -->
         <div class="text-center mb-5">
             <h1 class="fw-bold">Mercer County Board of Social Services</h1>
             <h1>Application Portal</h1>
+
             <p class="text-muted">Select an application to continue</p>
         </div>
 
         <!-- Application Grid -->
         <div class="row g-4">
+
             <!-- Emergency -->
-            <div class="col-6 col-md-4 col-lg-4">
-                <a href="#" class="app-card card shadow-sm h-100 text-center p-4" data-port="3001">
-                    <div class="app-icon mb-3">🚨</div>
-                    <h5 class="fw-semibold mb-0">Emergency Assistance</h5>
+            <div class="col-6 col-md-4">
+                <a href="#" class="app-card card shadow-sm h-100 p-4"
+                   data-port="3005">
+                    <div class="d-flex flex-column align-items-center text-center">
+                        <div class="icon-container mb-3">
+                            <i class="bi bi-life-preserver app-icon"
+                               aria-hidden="true"></i>
+                        </div>
+                        <h5 class="fw-semibold mb-0">Emergency Assistance</h5>
+                    </div>
                 </a>
             </div>
 
             <!-- Fraud -->
-            <div class="col-6 col-md-4 col-lg-4">
-                <a href="#" class="app-card card shadow-sm h-100 text-center p-4" data-port="3002">
-                    <div class="app-icon mb-3">🛡️</div>
-                    <h5 class="fw-semibold mb-0">Fraud Tracking</h5>
+            <div class="col-6 col-md-4">
+                <a href="#" class="app-card card shadow-sm h-100 p-4"
+                   data-port="3003">
+                    <div class="d-flex flex-column align-items-center text-center">
+                        <div class="icon-container mb-3">
+                            <i class="bi bi-shield-exclamation app-icon"
+                               aria-hidden="true"></i>
+                        </div>
+                        <h5 class="fw-semibold mb-0">Fraud Tracking</h5>
+                    </div>
                 </a>
             </div>
 
             <!-- Intranet -->
-            <div class="col-6 col-md-4 col-lg-4">
-                <a href="#" class="app-card card shadow-sm h-100 text-center p-4" data-port="3003">
-                    <div class="app-icon mb-3">🏢</div>
-                    <h5 class="fw-semibold mb-0">Employee Intranet</h5>
+            <div class="col-6 col-md-4">
+                <a href="#" class="app-card card shadow-sm h-100 p-4"
+                   data-port="3002">
+                    <div class="d-flex flex-column align-items-center text-center">
+                        <div class="icon-container mb-3">
+                            <i class="bi bi-building app-icon"
+                               aria-hidden="true"></i>
+                        </div>
+                        <h5 class="fw-semibold mb-0">Employee Intranet</h5>
+                    </div>
                 </a>
             </div>
 
             <!-- Inventory -->
-            <div class="col-6 col-md-4 col-lg-4">
-                <a href="#" class="app-card card shadow-sm h-100 text-center p-4" data-port="3004">
-                    <div class="app-icon mb-3">📦</div>
-                    <h5 class="fw-semibold mb-0">MIS Inventory Tracker</h5>
+            <div class="col-6 col-md-4">
+                <a href="#" class="app-card card shadow-sm h-100 p-4"
+                   data-port="3004">
+                    <div class="d-flex flex-column align-items-center text-center">
+                        <div class="icon-container mb-3">
+                            <i class="bi bi-box-seam app-icon"
+                               aria-hidden="true"></i>
+                        </div>
+                        <h5 class="fw-semibold mb-0">Inventory Tracking</h5>
+                    </div>
                 </a>
             </div>
 
             <!-- Phone -->
-            <div class="col-6 col-md-4 col-lg-4">
-                <a href="#" class="app-card card shadow-sm h-100 text-center p-4" data-port="3005">
-                    <div class="app-icon mb-3">📞</div>
-                    <h5 class="fw-semibold mb-0">Company Directory</h5>
+            <div class="col-6 col-md-4">
+                <a href="#" class="app-card card shadow-sm h-100 p-4"
+                   data-port="3006">
+                    <div class="d-flex flex-column align-items-center text-center">
+                        <div class="icon-container mb-3">
+                            <i class="bi bi-telephone app-icon"
+                               aria-hidden="true"></i>
+                        </div>
+                        <h5 class="fw-semibold mb-0">Directory</h5>
+                    </div>
                 </a>
             </div>
 
             <!-- Website -->
-            <div class="col-6 col-md-4 col-lg-4">
-                <a href="#" class="app-card card shadow-sm h-100 text-center p-4" data-port="3006">
-                    <div class="app-icon mb-3">🌐</div>
-                    <h5 class="fw-semibold mb-0">Public Website</h5>
+            <div class="col-6 col-md-4">
+                <a href="#" class="app-card card shadow-sm h-100 p-4"
+                   data-port="3001">
+                    <div class="d-flex flex-column align-items-center text-center">
+                        <div class="icon-container mb-3">
+                            <i class="bi bi-globe2 app-icon"
+                               aria-hidden="true"></i>
+                        </div>
+                        <h5 class="fw-semibold mb-0">Public Website</h5>
+                    </div>
                 </a>
             </div>
+
         </div>
 
         <!-- Footer -->
         <footer class="text-center mt-5 text-muted">
-            <small>Company Internal Applications</small>
+            <small>Mercer County Board of Social Services Internal Applications</small>
         </footer>
+
     </div>
 
-    <!-- Automatically use the hostname used to access the portal -->
+    <!-- Dynamic Application Links -->
     <script>
         document.querySelectorAll('[data-port]').forEach(link => {
             const port = link.dataset.port;
+
             link.href = `http://${window.location.hostname}:${port}`;
         });
     </script>
+
 </body>
 </html>
