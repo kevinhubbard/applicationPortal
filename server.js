@@ -13,6 +13,10 @@ app.use('/bootstrap', express.static(
   path.join(__dirname, 'node_modules/bootstrap/dist')
 ));
 
+app.use('/bootstrap-icons', express.static(
+  path.join(__dirname, 'node_modules/bootstrap-icons/font')
+));
+
 // Serve public assets
 app.use(express.static(path.join(__dirname, 'public')));
 
